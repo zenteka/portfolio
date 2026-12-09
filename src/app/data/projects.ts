@@ -19,8 +19,8 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     title: 'HiCVerse Platform',
-    description: 'Full-stack web platform integrating 1,000+ standardized human Hi-C contact maps with a unified query engine and interactive visualization. Built with Angular, FastAPI, Apache Parquet on AWS S3 (2TB+), and HiGlass. Deployed at hicverse.unil.ch via Docker Compose and Traefik.',
-    tags: ['Angular', 'FastAPI', 'Apache Parquet', 'AWS S3', 'Docker', 'Traefik', 'HiGlass', 'Python'],
+    description: 'Full-stack web platform integrating 1,000+ standardized human Hi-C contact maps in a Delta Lake lakehouse on S3-compatible object storage, with a unified query engine and interactive visualization. A human-in-the-loop Dagster orchestrator keeps the resource self-updating: new public data is discovered and processed automatically, and a curator approves each release. Built with Angular, FastAPI, Delta Lake, Polars and HiGlass; deployed at hicverse.unil.ch via Docker Compose and Traefik.',
+    tags: ['Angular', 'FastAPI', 'Delta Lake', 'Dagster', 'Polars', 'S3 object storage', 'Docker', 'Traefik', 'HiGlass', 'Python'],
     category: 'software',
     link: 'https://hicverse.unil.ch',
     featured: true,

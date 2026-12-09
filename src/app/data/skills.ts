@@ -74,14 +74,14 @@ export const TABS: Tab[] = [
     layout: 'subs',
     subs: [
       {
-        label: 'Data lake & storage',
-        intro: 'Columnar data lake on S3-compatible object storage, queried at pixel level.',
-        chips: ['*Apache Parquet', '*AWS S3', '*S3-compatible object storage', '*Data lake', 'DuckDB', 'HDF5'],
+        label: 'Lakehouse & storage',
+        intro: 'Delta Lake lakehouse on S3-compatible object storage, laid out for fast cohort-scale queries.',
+        chips: ['*Delta Lake|delta-rs', '*Apache Parquet', '*S3-compatible object storage', '*Lakehouse / data lake', 'Polars', 'DuckDB', 'AWS S3|prototyping', 'HDF5'],
       },
       {
-        label: 'Pipelines & ETL',
-        intro: 'Reproducible workflows from raw public data to a harmonized resource.',
-        chips: ['*Nextflow|nf-core', '*ETL / ELT', '*Data harmonization', 'hg19→hg38 liftover', 'Celery', 'Redis', 'SLURM'],
+        label: 'Pipelines & orchestration',
+        intro: 'Reproducible workflows from raw public data to a harmonized resource, orchestrated with a human in the loop.',
+        chips: ['*Dagster|assets, sensors, approval-gated jobs', '*Nextflow|nf-core', '*ETL / ELT', 'Human-in-the-loop curation', '*Data harmonization', 'hg19→hg38 liftover', 'Celery', 'Redis', 'SLURM'],
       },
       {
         label: 'APIs & serving',
