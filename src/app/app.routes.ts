@@ -7,11 +7,11 @@ import { SkillsComponent } from './pages/skills/skills';
 import { ConsultingComponent } from './pages/consulting/consulting';
 
 export const routes: Routes = [
-  { path: '', component: HomeComponent },
-  { path: 'about', component: AboutComponent },
-  { path: 'projects', component: ProjectsComponent },
-  { path: 'publications', component: PublicationsComponent },
-  { path: 'skills', component: SkillsComponent },
-  { path: 'consulting', component: ConsultingComponent },
+  { path: '', component: HomeComponent, title: 'Karol Piera — Data Engineering & Bioinformatics' },
+  { path: 'about', component: AboutComponent, title: 'About — Karol Piera' },
+  { path: 'projects', component: ProjectsComponent, title: 'Projects — Karol Piera' },
+  { path: 'publications', component: PublicationsComponent, title: 'Publications — Karol Piera' },
+  { path: 'skills', component: SkillsComponent, title: 'Skills — Karol Piera' },
+  { path: 'consulting', component: ConsultingComponent, title: 'Consulting — Karol Piera' },
   { path: '**', redirectTo: '' },
 ];

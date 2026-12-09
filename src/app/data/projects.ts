@@ -9,6 +9,7 @@ export interface Project {
   tags: string[];
   category: 'software' | 'hardware';
   link?: string;
+  code?: string; // note on code availability (repos private until publication)
   featured?: boolean;
   image?: string;
   videoSrc?: string;
@@ -23,15 +24,24 @@ export const PROJECTS: Project[] = [
     tags: ['Angular', 'FastAPI', 'Delta Lake', 'Dagster', 'Polars', 'S3 object storage', 'Docker', 'Traefik', 'HiGlass', 'Python'],
     category: 'software',
     link: 'https://hicverse.unil.ch',
+    code: 'Code available on request; public with the preprint.',
     featured: true,
     image: 'assets/images/hicVerse.png',
+  },
+  {
+    title: 'HiCVerse Orchestrator',
+    description: 'Human-in-the-loop automation that keeps the atlas up to date. A monthly Dagster schedule scans GEO, ENCODE and 4DN for new human Hi-C; an AI curation draft (Claude) proposes annotations that a curator approves; approved samples run through the Nextflow pipeline and are appended to the Delta Lake table as one commit; partitions are re-packed after appends with every row verified, and published to S3 only with a named approver.',
+    tags: ['Dagster', 'Delta Lake', 'Python', 'Docker', 'S3', 'Claude API'],
+    category: 'software',
+    code: 'Code available on request; public with the preprint.',
+    colSpan: 3,
   },
   {
     title: 'Hi-C Harmonization Pipeline',
     description: 'Nextflow DSL2 pipeline standardizing 1,000+ human Hi-C maps from ENCODE, 4DN, and NCBI to a common genome assembly (hg38), chromosome nomenclature, resolution set, and normalization scheme. Handles hg19→hg38 liftover, alternative contig removal, multi-resolution mcool generation, and ICE normalization.',
     tags: ['Nextflow', 'Python', 'hictk', 'cooler', 'HiCLift', 'SLURM', 'Bash'],
     category: 'software',
-    link: 'https://github.com/zenteka/hicverse_pipeline',
+    code: 'Code available on request; public with the preprint.',
     colSpan: 3,
   },
   {
@@ -39,7 +49,7 @@ export const PROJECTS: Project[] = [
     description: 'Advanced analysis of chromatin compartmentalization across biological contexts: health, disease, and perturbation studies (in collaboration). Encompasses large-scale sub-compartment calling, clustering, entropy-based plasticity metrics, GSEA, and GAM-based modelling of chromatin rank and variability to assign conserved loci to core compartment states.',
     tags: ['Python', 'scikit-learn', 'scipy', 'CALDER2', 'snATAC-seq', 'SnapATAC2', 'pandas', 'R'],
     category: 'software',
-    colSpan: 3,
+    colSpan: 6,
   },
   {
     title: 'Microfluidic Chip Design',

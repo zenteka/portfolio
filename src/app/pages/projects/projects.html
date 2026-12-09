@@ -17,6 +17,9 @@
         </div>
         <div class="project-card__body">
           <p class="project-card__desc">{{ project.description }}</p>
+          @if (project.code) {
+            <p class="project-card__code">{{ project.code }}</p>
+          }
           @if (project.image && project.link) {
             <a [href]="project.link" target="_blank" rel="noopener" class="project-card__logo-link">
               <img [src]="project.image" [alt]="project.title + ' logo'" class="project-card__logo" />
@@ -41,6 +44,9 @@
             }
           </div>
           <p class="project-card__desc">{{ project.description }}</p>
+          @if (project.code) {
+            <p class="project-card__code">{{ project.code }}</p>
+          }
           <div class="project-card__tags">
             @for (tag of project.tags; track tag) {
               <span class="tag">{{ tag }}</span>

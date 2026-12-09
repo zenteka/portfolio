@@ -31,7 +31,7 @@ export const TABS: Tab[] = [
     layout: 'subs',
     subs: [
       {
-        label: 'Languages',
+        label: 'Programming languages',
         chips: ['*Python', '*R', '*TypeScript', '*Bash', 'Lisp'],
       },
       {

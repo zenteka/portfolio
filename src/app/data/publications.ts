@@ -11,7 +11,7 @@ export interface Publication {
 export const PUBLICATIONS: Publication[] = [
   {
     authors: 'Piera K, et al.',
-    title: 'HiCVerse: a FastAPI-powered portal for interactive and programmatic querying of harmonized Hi-C data across a purpose-built database.',
+    title: 'HiCVerse: a human-in-the-loop, self-updating platform for 3D genomics.',
     journal: 'Manuscript in preparation.',
     status: 'in-preparation',
   },
