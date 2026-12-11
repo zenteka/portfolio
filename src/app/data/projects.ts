@@ -10,6 +10,8 @@ export interface Project {
   category: 'software' | 'hardware';
   link?: string;
   code?: string; // note on code availability (repos private until publication)
+  repo?: string; // public code repository
+  examples?: string; // usage examples repository
   featured?: boolean;
   image?: string;
   videoSrc?: string;
@@ -24,7 +26,9 @@ export const PROJECTS: Project[] = [
     tags: ['Angular', 'FastAPI', 'Delta Lake', 'Dagster', 'Polars', 'S3 object storage', 'Docker', 'Traefik', 'HiGlass', 'Python'],
     category: 'software',
     link: 'https://hicverse.unil.ch',
-    code: 'Code available on request; public with the preprint.',
+    repo: 'https://github.com/CSOgroup/HiCVerse',
+    examples: 'https://github.com/zenteka/hicverse-showcase',
+    code: 'Platform code is public; API examples in hicverse-showcase. Pipeline, orchestrator and analysis code follow with the preprint.',
     featured: true,
     image: 'assets/images/hicVerse.png',
   },

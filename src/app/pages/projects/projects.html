@@ -11,9 +11,17 @@
       <div class="project-card project-card--featured">
         <div class="project-card__header">
           <h3>{{ project.title }}</h3>
-          @if (project.link) {
-            <a [href]="project.link" target="_blank" rel="noopener" class="project-card__link">↗ Live</a>
-          }
+          <div class="project-card__links">
+            @if (project.link) {
+              <a [href]="project.link" target="_blank" rel="noopener" class="project-card__link">↗ Live</a>
+            }
+            @if (project.repo) {
+              <a [href]="project.repo" target="_blank" rel="noopener" class="project-card__link">↗ Code</a>
+            }
+            @if (project.examples) {
+              <a [href]="project.examples" target="_blank" rel="noopener" class="project-card__link">↗ API examples</a>
+            }
+          </div>
         </div>
         <div class="project-card__body">
           <p class="project-card__desc">{{ project.description }}</p>

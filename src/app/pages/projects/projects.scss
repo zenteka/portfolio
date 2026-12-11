@@ -28,6 +28,13 @@
     h3 { color: $text-primary; font-size: 1.1rem; }
   }
 
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    justify-content: flex-end;
+  }
+
   &__link {
     color: $teal-light;
     font-size: 0.9rem;
